@@ -8,6 +8,7 @@ import (
 	"github.com/maxcleme/adventofcode/2022"
 	"github.com/maxcleme/adventofcode/2024"
 	"github.com/maxcleme/adventofcode/2025"
+	_2026 "github.com/maxcleme/adventofcode/2026"
 	"github.com/spf13/cobra"
 )
 
@@ -25,4 +26,5 @@ func init() {
 	rootCmd.AddCommand(_2022.RootCmd)
 	rootCmd.AddCommand(_2024.RootCmd)
 	rootCmd.AddCommand(_2025.RootCmd)
+	rootCmd.AddCommand(_2026.RootCmd)
 }
